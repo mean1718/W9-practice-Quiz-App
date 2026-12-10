@@ -5,7 +5,7 @@ class QuestionScreen extends StatelessWidget {
   const QuestionScreen({super.key, required this.onAnswerSelected ,required this.question});
 
 
-  final Question question;
+  final Question question; //2.1
 
   final ValueChanged<String> onAnswerSelected;
 
@@ -20,7 +20,7 @@ class QuestionScreen extends StatelessWidget {
           Align(
             child: Text(
              // "Fake Question",
-              question.title,
+              question.title,  // real title
               textAlign: TextAlign.center,
               style: const TextStyle(fontSize: 25, color: Colors.white),
             ),
@@ -31,6 +31,8 @@ class QuestionScreen extends StatelessWidget {
           // QuestionButton("Fake Answer 1", onTap: () => onAnswerSelected("Fake Answer 1")),
           // QuestionButton("Fake Answer 2", onTap: () => onAnswerSelected("Fake Answer 2")),
           // QuestionButton("Fake Answer 3", onTap: () => onAnswerSelected("Fake Answer 3")  ),
+
+          // one button per possible answer 2.1
          for (String answer in question.possibleAnswers)
           QuestionButton(
           answer,

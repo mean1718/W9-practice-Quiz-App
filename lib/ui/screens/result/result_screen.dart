@@ -9,13 +9,13 @@ class ResultScreen extends StatelessWidget {
       {super.key,
       required this.onReStartPressed,
       required this.quiz,
-      required this.score,
+      required this.score, //
       required this.playerAnswerFor,
       });
  
   final VoidCallback onReStartPressed;
   final Quiz quiz;
-  final int score;
+  final int score; // new 3.4 (result screen)
   final String? Function(String questionId) playerAnswerFor;
   
 

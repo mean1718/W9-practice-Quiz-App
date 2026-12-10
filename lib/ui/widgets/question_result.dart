@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../model/question.dart';
 import '../theme/theme.dart';
-
+// BONUS Detailed results
 class QuestionResult extends StatelessWidget {
   const QuestionResult({
     super.key,
